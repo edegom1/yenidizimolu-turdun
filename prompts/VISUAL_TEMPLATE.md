@@ -1,6 +1,6 @@
 # Görsel prompt şablonu
 
-Aşağıdaki sırayı değiştirme. Köşeli alanları istek için somut bilgilerle doldur; belirsiz sıfat kullanma. Karakter varsa `CHARACTERS.md` içindeki ilgili tanımı aynen ekle.
+Aşağıdaki sırayı değiştirme. Köşeli alanları istek için somut bilgilerle doldur; belirsiz sıfat kullanma. Karakter varsa `CHARACTERS.md` içindeki ilgili tanımı aynen ekle. Kaynak ilkelerinin projeye uyarlanmış kısa kontrolü: `references/PROMPT_APPLICATION.md`.
 
 **SAHNE:** [plan türü, yer, zaman ve mekân]
 **ÖZNE:** [karakterin birebir sabit tanımı veya karakter dışı özne]
