@@ -5,9 +5,11 @@ Total output lines: 56
 
 **Bölüm:** 1 — Gizemli Yumurta  
 **Ad notu:** “Türkemon” ticari araştırma tamamlanana kadar placeholder'dır.  
-**Durum:** Promptlar hazır; V03 ana keşif karesi için görsel üretimi başlatıldı ve sonuç gözden geçirilecek. Diğer görsel/ses render çıktıları henüz üretilmedi.
+**Durum:** V03 ana keşif karesi üretildi ve gözden geçirildi; diğer görsel/ses render çıktıları henüz üretilmedi.
 
-Her görsel promptunda sıra SAHNE → ÖZNE → EYLEM → DETAY → KISITLAMA → ÇIKTI olarak korunur. Hepsi 16:9, 1920x1080 içindir.
+**V03 teslimi:** `s01e01_v03_egg_discovery.png` — 2560×1440, 16:9; taş odada yumurta keşfi. Görsel gözden geçirildi; metin/logo yok, kompozisyon ve palet brief ile uyumlu.
+
+Her görsel promptunda sıra SAHNE → ÖZNE → EYLEM → DETAY → KISITLAMA → ÇIKTI olarak korunur. Hepsi 16:9, 1920x1080 hedef içindir; üretilen V03 2560×1440 çözünürlüktedir.
 
 ## V01 — Açılış: Kapadokya esintili köy
 **SAHNE:** Geniş plan, Anadolu'da Kapadokya esintili taş köy, sabah.
@@ -46,5 +48,4 @@ Her görsel promptunda sıra SAHNE → ÖZNE → EYLEM → DETAY → KISITLAMA �
 - `s01e01_sfx.wav` — yaprak esintisi, yumuşak taş kayması, yumurtanın iki kısa + bir uzun tıkırtısı ve ışık titreşimi. Ani yüksek ses veya korkutucu efekt kullanma.
 
 Diyalogdaki özel ad telaffuzu: Türkemon = “Tür-ke-mon”; Bozkurt = “Boz-kurt”; Kapadokya = “Ka-pa-dok-ya”. Bu manifest, ses veya görsel dosyası üretilmiş olduğu anlamına gelmez.
-
 
