@@ -5,7 +5,7 @@ Total output lines: 56
 
 **Bölüm:** 1 — Gizemli Yumurta  
 **Ad notu:** “Türkemon” ticari araştırma tamamlanana kadar placeholder'dır.  
-**Durum:** Tamamlandı. Yedi 16:9 sahne karesi ve 9 dakikalık hareketli 2D animatik render edildi; 1920×1080, 24 fps, AV1 + AAC, 540 saniye.
+**Durum:** Bölüm 1 hareketli video teslim edildi: 9:00, 1920×1080, 24 fps, AV1 + AAC. Blender ile oluşturulmuş rigli 2D vektör karakterler, animasyonlu sahne öğeleri ve hareketli kamera içerir.
 
 **V03 teslimi:** `s01e01_v03_egg_discovery.png` — 1920×1080, 16:9 son kare; `s01e01_v03_egg_discovery_2k.png` — 2560×1440 ana render. Taş odada yumurta keşfi; görüntü kontrol edildi, metin/logo yok. Diğer kareler V01–V07 adlandırmasıyla eklendi.
 
@@ -47,11 +47,12 @@ Her görsel promptunda sıra SAHNE → ÖZNE → EYLEM → DETAY → KISITLAMA �
 - `s01e01_ambience.flac` — düşük seviyeli sentetik ambiyans stem'i.
 - `s01e01_sfx.flac` — final yumurta ritmi için iki kısa + bir uzun yumuşak tını.
 
-- `s01e01_episode_animation.mp4` — tamamlanmış 9:00 çıktı: 1920×1080, 24 fps, AV1 video + AAC ses; hareketli kamera, dissolve geçişleri, su/yaprak/rüzgâr izleri ve yumurta ışık katmanı.
+- `s01e01_episode_animation.mp4` — 9:00 çıktı: 1920×1080, 24 fps, AV1 video + AAC ses; rigli karakter pozu/yürüme döngüleri, göz ve ağız hareketleri, kuyruk, yumurta parıltısı ve kamera hareketi.
 - `s01e01_preview.jpg` — 08:45 final sahne önizlemesi.
-- `../../scripts/build_s01e01.ps1` — video render komutu.
+- `../../scripts/build_s01e01.ps1` — yedi animasyon klibini render edip bölümü birleştiren komut.
+- `s01e01_character_animation.blend` — düzenlenebilir Blender sahnesi.
 
-Animasyon türü: kamera, geçiş ve 2D efekt hareketleri içeren animatik; tam rig'lenmiş karakter kare animasyonu değildir. Sentetik TTS ses taslağı nihai oyuncu kaydı değildir.
+Animasyon türü: özgün, prosedürel 2D vektör puppet/rig animasyonu. Yedi kısa hareket döngüsü dokuz dakikalık zaman çizelgesinde tekrarlanır; kare kare stüdyo animasyonu değildir. Ses sentetik TTS taslağıdır.
 
 Diyalogdaki özel ad telaffuzu: Türkemon = “Tür-ke-mon”; Bozkurt = “Boz-kurt”; Kapadokya = “Ka-pa-dok-ya”. Video kareleri, ses stem'leri ve MP4 teslimi üretildi. “Türkemon” marka araştırması yapılana kadar placeholder olarak kalır.
 
