@@ -5,9 +5,9 @@ Total output lines: 56
 
 **Bölüm:** 1 — Gizemli Yumurta  
 **Ad notu:** “Türkemon” ticari araştırma tamamlanana kadar placeholder'dır.  
-**Durum:** V03 ana keşif karesi üretildi ve gözden geçirildi; diğer görsel/ses render çıktıları henüz üretilmedi.
+**Durum:** Tamamlandı. Yedi 16:9 sahne karesi ve 9 dakikalık hareketli 2D animatik render edildi; 1920×1080, 24 fps, AV1 + AAC, 540 saniye.
 
-**V03 teslimi:** `s01e01_v03_egg_discovery.png` — 1920×1080, 16:9 son kare; `s01e01_v03_egg_discovery_2k.png` — 2560×1440 ana render. Taş odada yumurta keşfi; görüntü kontrol edildi, metin/logo yok.
+**V03 teslimi:** `s01e01_v03_egg_discovery.png` — 1920×1080, 16:9 son kare; `s01e01_v03_egg_discovery_2k.png` — 2560×1440 ana render. Taş odada yumurta keşfi; görüntü kontrol edildi, metin/logo yok. Diğer kareler V01–V07 adlandırmasıyla eklendi.
 
 Her görsel promptunda sıra SAHNE → ÖZNE → EYLEM → DETAY → KISITLAMA → ÇIKTI olarak korunur. Hepsi 16:9, 1920x1080 teslim ölçüsündedir; 2K ana render ayrıca korunur.
 
@@ -42,10 +42,16 @@ Her görsel promptunda sıra SAHNE → ÖZNE → EYLEM → DETAY → KISITLAMA �
 **KISITLAMA:** metin yok, watermark yok, gerçekçi fotoğraf stili yok, Pokémon benzeri top/rozet yok. Harf, logo, çatlama, içinden yaratık çıkması veya başka esere özgü simge yok.
 **ÇIKTI:** 16:9, 1920x1080, Bölüm 1 final karesi.
 
-## Ses teslim listesi
-- `s01e01_dialogue.wav` — diyalog ve anlatıcı; -16 LUFS hedefi, gürültü temizliği.
-- `s01e01_ambience.wav` — köy sabahı, taş geçit rüzgârı ve su odası tonu; düşük seviyeli, diyalog boşluklarına göre düzenle.
-- `s01e01_sfx.wav` — yaprak esintisi, yumuşak taş kayması, yumurtanın iki kısa + bir uzun tıkırtısı ve ışık titreşimi. Ani yüksek ses veya korkutucu efekt kullanma.
+## Ses / video teslim listesi
+- `s01e01_dialogue.flac` — diyalog ve anlatıcı stem'i; yerel sentetik Türkçe ses, taslak kaydı.
+- `s01e01_ambience.flac` — düşük seviyeli sentetik ambiyans stem'i.
+- `s01e01_sfx.flac` — final yumurta ritmi için iki kısa + bir uzun yumuşak tını.
 
-Diyalogdaki özel ad telaffuzu: Türkemon = “Tür-ke-mon”; Bozkurt = “Boz-kurt”; Kapadokya = “Ka-pa-dok-ya”. Bu manifest, ses veya görsel dosyası üretilmiş olduğu anlamına gelmez.
+- `s01e01_episode_animation.mp4` — tamamlanmış 9:00 çıktı: 1920×1080, 24 fps, AV1 video + AAC ses; hareketli kamera, dissolve geçişleri, su/yaprak/rüzgâr izleri ve yumurta ışık katmanı.
+- `s01e01_preview.jpg` — 08:45 final sahne önizlemesi.
+- `../../scripts/build_s01e01.ps1` — video render komutu.
+
+Animasyon türü: kamera, geçiş ve 2D efekt hareketleri içeren animatik; tam rig'lenmiş karakter kare animasyonu değildir. Sentetik TTS ses taslağı nihai oyuncu kaydı değildir.
+
+Diyalogdaki özel ad telaffuzu: Türkemon = “Tür-ke-mon”; Bozkurt = “Boz-kurt”; Kapadokya = “Ka-pa-dok-ya”. Video kareleri, ses stem'leri ve MP4 teslimi üretildi. “Türkemon” marka araştırması yapılana kadar placeholder olarak kalır.
 

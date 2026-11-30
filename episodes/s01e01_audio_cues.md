@@ -1,7 +1,7 @@
 # S01E01 — Diyalog ve ses cue sheet
 
-**Kayıt durumu:** Kayıt metni / cue sheet hazır; WAV dosyası henüz kayıt veya render edilmedi.  
-**Diyalog miks hedefi:** -16 LUFS, gürültü temizliği açık, müzik diyalog altında.  
+**Kayıt durumu:** Cue sheet'e göre 9 dakikalık yerel sentetik Türkçe TTS taslak stem'i üretildi ve FLAC olarak saklandı; profesyonel oyuncu kaydı değildir.
+**Diyalog miks hedefi:** -16 LUFS hedeflendi; hafif sınırlama ve düşük seviyeli ambiyans/efekt uygulandı.
 **Telaffuz:** Türkemon = “Tür-ke-mon”; Bozkurt = “Boz-kurt”; Kapadokya = “Ka-pa-dok-ya”.
 
 Replik metinleri [senaryodakiyle](s01e01_gizemli_yumurta.md) aynıdır. Zaman kodları 09:00'lık storyboard montajına göredir.
@@ -38,9 +38,10 @@ Replik metinleri [senaryodakiyle](s01e01_gizemli_yumurta.md) aynıdır. Zaman ko
 | 08:35 | Yumurtanın ritmi | İki kısa, bir uzun, yumuşak ve net tıkırtı; konuşmayı örtmez. |
 
 ## Teslim dosyaları
-- `assets/s01e01/s01e01_dialogue.wav`
-- `assets/s01e01/s01e01_ambience.wav`
-- `assets/s01e01/s01e01_sfx.wav`
+- `assets/s01e01/s01e01_dialogue.flac`
+- `assets/s01e01/s01e01_ambience.flac`
+- `assets/s01e01/s01e01_sfx.flac`
+- `assets/s01e01/s01e01_episode_animation.mp4`
 
-Bu cue sheet üretim tarifidir; kayıt/render yapılmış olduğu anlamına gelmez.
+TTS ses taslak niteliğindedir; yayın sürümü için karakter oyuncularının kaydı gerekir.
 
