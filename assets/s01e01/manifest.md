@@ -7,9 +7,9 @@ Total output lines: 56
 **Ad notu:** “Türkemon” ticari araştırma tamamlanana kadar placeholder'dır.  
 **Durum:** V03 ana keşif karesi üretildi ve gözden geçirildi; diğer görsel/ses render çıktıları henüz üretilmedi.
 
-**V03 teslimi:** `s01e01_v03_egg_discovery.png` — 2560×1440, 16:9; taş odada yumurta keşfi. Görsel gözden geçirildi; metin/logo yok, kompozisyon ve palet brief ile uyumlu.
+**V03 teslimi:** `s01e01_v03_egg_discovery.png` — 1920×1080, 16:9 son kare; `s01e01_v03_egg_discovery_2k.png` — 2560×1440 ana render. Taş odada yumurta keşfi; görüntü kontrol edildi, metin/logo yok.
 
-Her görsel promptunda sıra SAHNE → ÖZNE → EYLEM → DETAY → KISITLAMA → ÇIKTI olarak korunur. Hepsi 16:9, 1920x1080 hedef içindir; üretilen V03 2560×1440 çözünürlüktedir.
+Her görsel promptunda sıra SAHNE → ÖZNE → EYLEM → DETAY → KISITLAMA → ÇIKTI olarak korunur. Hepsi 16:9, 1920x1080 teslim ölçüsündedir; 2K ana render ayrıca korunur.
 
 ## V01 — Açılış: Kapadokya esintili köy
 **SAHNE:** Geniş plan, Anadolu'da Kapadokya esintili taş köy, sabah.
