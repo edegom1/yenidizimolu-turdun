@@ -1,11 +1,11 @@
-id,theme,question,phrase_pool,location
-001,yılbaşı,"Anne AI, yılbaşında arkadaşlarla dışarı çıkıp eğlenmek istiyorum, ne önerirsin?",yemek|hırka|komşu,01_salon
-002,yemek,"Anne AI, bu akşam dışarıdan yemek söylesem olur mu?",yemek|ben sana demiştim,02_mutfak
-003,hırka,"Anne AI, İstiklal'de yılbaşı ışıklarına bakmaya gideceğim, ne giyeyim?",hırka|çorap|üşüyeceksin,03_istiklal
-004,evlilik,"Anne AI, sevgilimle Galata manzaralı bir balkonda yılbaşı yapacağız.",evlilik|komşunun oğlu,04_galata_balkon
-005,alışveriş,"Anne AI, Kapalıçarşı'dan yılbaşı hediyesi almak istiyorum, önerin var mı?",komşu|ben sana demiştim,05_kapalicarsi
-006,market,"Anne AI, manavdan ne alayım?",yemek|ütü,06_manav
-007,ulaşım,"Anne AI, gece vapurla Beşiktaş'a geçeceğim, sorun olur mu?",üşüyeceksin|hırka,07_besiktas_iskele
-008,kar,"Anne AI, kar yağmış, dışarıda kartopu oynayacağım!",çorap|hırka|üşüyeceksin,08_karli_sokak
-009,temizlik,"Anne AI, pazar günü geç kalksam olur mu?",pazar temizliği|ütü,02_mutfak
-010,komşu,"Anne AI, yeni bir işe başladım!",komşunun oğlu|gururlu,01_salon
+id,theme,question,phrase_pool,location,cast
+001,yılbaşı,"Anne AI, yılbaşında arkadaşlarla dışarı çıkıp eğlenmek istiyorum, ne önerirsin?",yemek|hırka|Emel Teyze geliyor,01_salon,ediz|ebru|emre
+002,yemek,"Anne AI, bu akşam dışarıdan yemek söylesem olur mu?",yemek|ben sana demiştim|Emine Teyze'nin oğlu annesinin yemeğinden başkasını yemiyor,02_mutfak,ediz|ebru|ege
+003,hırka,"Anne AI, İstiklal'de yılbaşı ışıklarına bakmaya gideceğim, ne giyeyim?",hırka|çorap|üşüyeceksin,03_istiklal,ediz|ebru|emel
+004,evlilik,"Anne AI, sevgilimle Galata manzaralı bir balkonda yılbaşı yapacağız.",evlilik ne zaman|Emine Teyze'nin oğlu evlendi torunu yolda,04_galata_balkon,ediz|ebru|emine
+005,alışveriş,"Anne AI, Kapalıçarşı'dan yılbaşı hediyesi almak istiyorum, önerin var mı?",ben sana demiştim|Furkan Amca'nın oğlu annesine altın aldı,05_kapalicarsi,ediz|ebru|furkan
+006,market,"Anne AI, manavdan ne alayım?",yemek|Enes Amca'ya sor o bilir|mandalina,06_manav,ediz|ebru|enes
+007,ulaşım,"Anne AI, gece vapurla Beşiktaş'a geçeceğim, sorun olur mu?",üşüyeceksin|hırka|Furkan Amca arabayla bırakır,07_besiktas_iskele,ediz|ebru|furkan
+008,kar,"Anne AI, kar yağmış, dışarıda kartopu oynayacağım!",çorap|hırka|üşüyeceksin|Ege'yi de al,08_karli_sokak,ediz|ebru|ege
+009,temizlik,"Anne AI, pazar günü geç kalksam olur mu?",pazar temizliği|ütü|Emel Teyze sabah dokuzda gelecek,02_mutfak,ediz|ebru|emre|emel
+010,komşunun oğlu,"Anne AI, yeni bir işe başladım!",Furkan Amca'nın oğlu mühendis oldu ev aldı|Emine Teyze'nin oğlu her pazar annesini arıyor|gururlu,01_salon,ediz|ebru|furkan|emine

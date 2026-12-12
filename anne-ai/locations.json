@@ -1,0 +1,46 @@
+{
+  "_note": "Gerçek İstanbul mekânları, karakterlerle uyumlu anime arka plan stilinde. Her mekânın geniş (_wide) ve yakın (_close) versiyonu var.",
+  "background_style_en": "anime background art, detailed hand-painted slice-of-life anime film background, soft painterly lighting, rich atmosphere, vertical 9:16, empty open space in the lower-center third of the frame for characters, no people, no characters, no readable text, no logos, no watermark",
+  "locations": {
+    "01_salon": {
+      "name": "Kadıköy apartman salonu (yılbaşı)",
+      "wide_en": "interior of a cozy middle-class apartment living room in Kadıköy, Istanbul on New Year's Eve, evening, warm lamp light and colorful string lights on a small decorated pine tree in the corner, beige corner sofa with crocheted lace doilies, wooden coffee table with a bowl of tangerines, mixed nuts and tulip-shaped Turkish tea glasses, a TV softly glowing on a sideboard, patterned Turkish rug, framed family photos, lace curtains over a window with night city lights",
+      "close_en": "close view of the corner of a cozy Kadıköy apartment living room on New Year's Eve, beige sofa with a crocheted lace doily and a knitted throw blanket, side table with a peeled tangerine and a steaming tulip-shaped tea glass, warm bokeh of colorful string lights, TV glow on the wall"
+    },
+    "02_mutfak": {
+      "name": "Mutfak masası",
+      "wide_en": "a lived-in Turkish apartment kitchen on a winter evening, small wooden table with a floral oilcloth, a pot of stuffed grape leaves on the stove, a steaming double teapot on the burner, jars of pickles and spices on open shelves, a wall calendar, steamed-up window with night city lights",
+      "close_en": "close view of a Turkish kitchen table in the evening, floral oilcloth, a plate piled with stuffed grape leaves, a bowl of lentil soup with a lemon wedge, bread basket, tulip-shaped tea glasses, rising steam, softly blurred shelves behind"
+    },
+    "03_istiklal": {
+      "name": "İstiklal Caddesi, yılbaşı gecesi",
+      "wide_en": "İstiklal Avenue in Beyoğlu, Istanbul on New Year's Eve night, historic 19th-century facades, strings of warm festive lights across the street, red nostalgic tram rails on wet cobblestones reflecting the lights, light drizzle, cold blue night with warm highlights",
+      "close_en": "close detail on İstiklal Avenue at night, wet cobblestones and a glistening tram rail, out-of-focus festive lights and a historic stone facade, a closed shop shutter, misty cold air"
+    },
+    "04_galata_balkon": {
+      "name": "Galata Kulesi manzaralı balkon",
+      "wide_en": "a small old Istanbul apartment balcony with a wrought-iron railing on a winter night, potted geraniums and a folded chair, view over terracotta rooftops toward the illuminated Galata Tower, faint New Year fireworks in the distant sky",
+      "close_en": "close view of a wrought-iron balcony railing in Istanbul at night, a steaming tea glass on the ledge, Galata Tower glowing softly in the background, a few distant firework sparks, night mist"
+    },
+    "05_kapalicarsi": {
+      "name": "Kapalıçarşı",
+      "wide_en": "the ornate Ottoman stone gate of the Grand Bazaar in Istanbul on a winter evening, hanging lanterns glowing warm, painted vaulted ceiling visible through the arch, wet stone pavement",
+      "close_en": "close view inside the Grand Bazaar of Istanbul, clusters of colorful mosaic glass lamps glowing, stacks of patterned ceramic bowls and woven textiles on a shop display, vaulted ceiling softly blurred"
+    },
+    "06_manav": {
+      "name": "Mahalle manavı",
+      "wide_en": "a small neighborhood greengrocer storefront on an Istanbul side street on a winter evening, wooden crates of tangerines, oranges, pomegranates, leeks and spinach on the sidewalk, a striped awning, warm light from inside, wet pavement",
+      "close_en": "close view of wooden produce crates at an Istanbul greengrocer, glossy tangerines with leaves, pomegranates, bunches of parsley, a blank price card, warm light, soft street bokeh"
+    },
+    "07_besiktas_iskele": {
+      "name": "Beşiktaş iskelesi",
+      "wide_en": "the Beşiktaş ferry pier in Istanbul on a winter night, a classic white-and-yellow Bosphorus city ferry docked, seagulls in the air, Bosphorus water reflecting city lights, the lit Bosphorus Bridge in the distance, wet pier deck",
+      "close_en": "close view at the Beşiktaş pier at night, a mooring rope and iron bollard, the warm lamp of a simit cart glowing out of focus, dark water with reflected lights, a seagull on a railing"
+    },
+    "08_karli_sokak": {
+      "name": "Karlı sokak",
+      "wide_en": "a sloped residential street in an old Istanbul neighborhood covered in fresh snow at night, old wooden and stone houses with warm lit windows, a yellow street lamp glowing on falling snowflakes, a snow-covered parked car, untouched snow on cobblestones",
+      "close_en": "close view of a snowy Istanbul street at night, snow on a wrought-iron fence and a stray cat's food bowl, warm street-lamp glow with falling snowflakes, a lit window softly blurred behind"
+    }
+  }
+}

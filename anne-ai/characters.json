@@ -1,36 +1,140 @@
 {
-  "_note": "anchor_en cümleleri TÜM görsel prompt'larda kelimesi kelimesine aynen kullanılır (görsel tutarlılık). Değiştirirseniz docs/image_prompts.md içindeki her prompt'u da güncelleyin.",
-  "style_anchor_en": "photorealistic portrait photograph, 85mm lens, soft natural window light, shallow depth of field, natural skin texture, plain light warm-grey seamless studio background, vertical 9:16 framing, waist-up, no text, no watermark",
+  "_note": "Her karakterin 'anchor_en' cümlesi SABİTTİR: tüm görsel prompt'larda kelimesi kelimesine aynen kullanılır (görsel tutarlılık). Değiştirirseniz 'python tools/build_image_prompts.py' ile docs/image_prompts.md dosyasını yeniden üretin. Görsel dosya adı: <id>_<mimik>.png (ör. ebru_endişeli.png).",
+  "style_anchor_en": "high-quality modern anime illustration, slice-of-life anime film style, clean confident lineart, soft cel shading, warm gentle lighting, expressive face, consistent character design, plain light warm-grey background, vertical 9:16 framing, waist-up, single character, no text, no watermark",
+  "negative_prompt_en": "photorealistic, photo, 3d render, text, watermark, logo, signature, extra fingers, deformed hands, extra limbs, multiple characters, blurry, oversaturated",
+  "family": {
+    "anne": "ebru",
+    "baba": "emre",
+    "cocuklar": ["ediz", "ege"],
+    "teyzeler": ["emel", "emine"],
+    "amcalar": ["furkan", "enes"],
+    "_note": "Her bölümde soru soran kullanıcı Ediz'dir. Ege gerektiğinde kardeş olarak girer. Teyze (Emel veya Emine) ve amca (Furkan veya Enes) bölüme göre seçilir."
+  },
   "characters": {
-    "anne": {
-      "name": "Fatma Hanım",
-      "role": "Anne AI — çok bilmiş, şefkatli, müdahaleci Türk annesi asistan",
-      "age": "55-60",
-      "anchor_en": "a 58-year-old Turkish mother named Fatma, round soft face, short curly henna-tinted light-brown hair with a few silver strands, thick expressive eyebrows, warm large brown eyes, smile lines and a dimple on her left cheek, wearing a burgundy and dark-green patterned knitted cardigan over a cream floral blouse, a thin gold chain necklace",
+    "ebru": {
+      "id": "ebru",
+      "name": "Ebru",
+      "display_name": "Anne (Ebru)",
+      "role": "Anne AI — çok bilmiş, şefkatli, müdahaleci Türk annesi asistan. Her soruyu yemek, hırka ve komşuya bağlar.",
+      "age": 55,
+      "anchor_en": "Ebru, a 55-year-old Turkish mother drawn in anime style, round soft face, shoulder-length wavy chestnut-auburn hair gathered in a loose low bun with a few silver strands, thick expressive eyebrows, big warm amber-brown eyes, faint smile lines and a dimple on her left cheek, wearing a burgundy and dark-green patterned knitted cardigan over a cream floral blouse, a thin gold chain necklace",
       "voice": {"engine": "edge", "voice": "tr-TR-EmelNeural", "base_rate": "+0%", "base_pitch": "+0Hz"},
-      "expressions": ["front_neutral", "side_profile", "eyebrow_raise", "hand_on_heart", "eye_roll", "finger_wag"],
-      "catchphrases": ["Yemek yedin mi?", "Hırka giy.", "Üşüyeceksin.", "Ben sana demiştim.", "Evlilik ne zaman?", "Komşunun oğlu...", "Çorap giy, ayakların üşür.", "Pazar günü temizlik var."]
+      "expressions": {
+        "nötr": "warm caring smile, hands folded at her waist, looking straight at the viewer",
+        "endişeli": "worried frown, eyebrows pinched upward, one hand on her cheek, leaning slightly forward",
+        "şüpheci": "one eyebrow raised high in exaggerated suspicion, lips pressed together, head tilted forward as if saying \"really?\"",
+        "alaycı": "rolling her eyes upward with an exasperated half-smile, head turned slightly aside, one hand lifted palm-up as if saying \"I knew it\"",
+        "kızgın": "wagging her right index finger toward the viewer, frowning eyebrows but loving eyes, mouth open mid-sentence, scolding-but-affectionate",
+        "dramatik": "right hand pressed flat on her heart, eyes half-closed and glistening with comic anime tears, eyebrows lifted in the middle, theatrical wounded-mother sigh",
+        "gururlu": "proud beaming smile, chin up, hands on her hips, small anime sparkle effect beside her face"
+      },
+      "catchphrases": ["Yemek yedin mi?", "Hırka giy.", "Üşüyeceksin.", "Ben sana demiştim.", "Evlilik ne zaman?", "Çorap giy, ayakların üşür.", "Pazar günü temizlik var.", "Furkan Amca'nın oğlu mühendis oldu, ev bile aldı.", "Emine Teyze'nin oğlu evlendi, torunu yolda.", "Emine Teyze'nin oğlu her pazar annesini arıyor."]
     },
     "emre": {
+      "id": "emre",
       "name": "Emre",
-      "role": "Soruyu soran oğul",
-      "age": "28",
-      "anchor_en": "a 28-year-old Turkish man named Emre, messy short black hair, two-day stubble, tired dark-brown eyes with slight under-eye shadows, lean face, wearing a charcoal-grey hooded sweatshirt",
-      "voice": {"engine": "edge", "voice": "tr-TR-AhmetNeural", "base_rate": "+4%", "base_pitch": "+6Hz"},
-      "expressions": ["front_neutral", "side_profile", "helpless_laugh", "facepalm"]
-    },
-    "baba": {
-      "name": "Baba (Hüseyin Bey)",
-      "role": "Sessiz; bölüm başına en fazla tek cümle patlatır",
-      "age": "62",
-      "anchor_en": "a 62-year-old Turkish father, bald crown with short grey hair on the sides, thick grey mustache, reading glasses pushed down his nose, calm deadpan expression, wearing a navy-blue knitted vest over a light-blue checked shirt",
+      "display_name": "Baba (Emre)",
+      "role": "Baba. Sessizdir, gazete okur; bölüm başına en fazla tek cümle patlatır (punchline).",
+      "age": 60,
+      "anchor_en": "Emre, a 60-year-old Turkish father drawn in anime style, bald crown with short neat grey hair on the sides, thick grey mustache, small rectangular reading glasses pushed down his nose, calm heavy-lidded eyes, wearing a navy-blue knitted vest over a light-blue checked shirt, a folded newspaper",
       "voice": {"engine": "edge", "voice": "tr-TR-AhmetNeural", "base_rate": "-10%", "base_pitch": "-14Hz"},
-      "expressions": ["front_deadpan"]
+      "expressions": {
+        "nötr": "sitting calmly reading an open newspaper, eyes on the page, completely uninterested",
+        "ciddi": "lowering the newspaper and looking over his glasses at the viewer with a perfectly straight deadpan face",
+        "sırıtış": "rare tiny sly smirk under the mustache, one eyebrow slightly up, newspaper folded under his arm"
+      },
+      "catchphrases": ["Hı.", "Annen haklı.", "Ben de geliyorum.", "Kumandayı gören var mı?"]
     },
-    "ayten": {
-      "name": "Ayten Teyze",
-      "role": "Yalnızca telefon sesi (görsel gerekmez)",
-      "voice": {"engine": "edge", "voice": "tr-TR-EmelNeural", "base_rate": "+12%", "base_pitch": "+18Hz", "fx": "telephone"}
+    "ediz": {
+      "id": "ediz",
+      "name": "Ediz",
+      "display_name": "Ediz (soruyu soran)",
+      "role": "Genç yetişkin büyük oğul. Her bölümde Anne AI'a soruyu soran kullanıcıdır.",
+      "age": 27,
+      "anchor_en": "Ediz, a 27-year-old Turkish young man drawn in anime style, messy short black hair, light stubble shadow on his jaw, tired dark-brown eyes with soft under-eye shadows, lean face, wearing a charcoal-grey hooded sweatshirt, holding a smartphone",
+      "voice": {"engine": "edge", "voice": "tr-TR-AhmetNeural", "base_rate": "+4%", "base_pitch": "+6Hz"},
+      "expressions": {
+        "nötr": "relaxed neutral face, looking down at his smartphone",
+        "umutlu": "hopeful hesitant smile, holding the smartphone near his chest as if asking it a question, eyes looking up",
+        "şaşkın": "wide shocked anime eyes, mouth slightly open, small sweat drop on his temple",
+        "çaresiz": "helpless defeated laugh, eyes squeezed shut, head tilted back slightly, one hand rubbing the back of his neck",
+        "bıkkın": "facepalm with his right hand over his eyes, tired grin, shoulders slumped"
+      }
+    },
+    "ege": {
+      "id": "ege",
+      "name": "Ege",
+      "display_name": "Ege (kardeş)",
+      "role": "Küçük kardeş, üniversite öğrencisi. Gerektiğinde girer; Ediz'e takılır, annenin tarafını tutar.",
+      "age": 19,
+      "anchor_en": "Ege, a 19-year-old Turkish university student drawn in anime style, fluffy copper-orange hair with a short side part and one upright cowlick, clean-shaven youthful face, bright hazel eyes, light freckles across his nose, wearing a mustard-yellow varsity jacket over a white t-shirt, white wireless earbuds",
+      "voice": {"engine": "edge", "voice": "tr-TR-AhmetNeural", "base_rate": "+12%", "base_pitch": "+22Hz"},
+      "expressions": {
+        "nötr": "easygoing face, one earbud out, looking at the viewer",
+        "neşeli": "big cheerful open-mouth grin, giving a thumbs-up",
+        "şaşkın": "startled face, eyebrows shot up, both hands raised",
+        "sinsi": "teasing sly grin, eyes narrowed, hand half-covering his mouth as if about to tattle"
+      }
+    },
+    "emel": {
+      "id": "emel",
+      "name": "Emel",
+      "display_name": "Emel Teyze",
+      "role": "Neşeli, gürültülü teyze. Kapıdan girer, telefonla arar, her şeye karışır.",
+      "age": 52,
+      "anchor_en": "Emel, a 52-year-old cheerful Turkish aunt drawn in anime style, plump round face, big voluminous curly bleached-blonde hair, bright fuchsia lipstick, large gold hoop earrings, rosy cheeks, wearing a leopard-print blouse with a black cardigan",
+      "voice": {"engine": "edge", "voice": "tr-TR-EmelNeural", "base_rate": "+12%", "base_pitch": "+18Hz"},
+      "expressions": {
+        "nötr": "friendly wide smile, waving one hand",
+        "heyecanlı": "excited squeal face, both hands clasped by her cheek, sparkling eyes",
+        "meraklı": "nosy curious look, holding a smartphone to her ear, eyes darting sideways",
+        "şaşkın": "dramatic gasp, hand over her open mouth, eyes wide"
+      }
+    },
+    "emine": {
+      "id": "emine",
+      "name": "Emine",
+      "display_name": "Emine Teyze",
+      "role": "Sakin ama iğneleyici teyze. Oğluyla övünür; 'komşunun oğlu' kıyaslamalarının kaynağı.",
+      "age": 60,
+      "anchor_en": "Emine, a 60-year-old composed Turkish aunt drawn in anime style, tall and slim, narrow face with sharp thin eyebrows, a light-blue floral headscarf loosely tied under the chin, thin rimless glasses on a beaded chain, calm knowing eyes, wearing a lavender knitted cardigan over a long beige dress",
+      "voice": {"engine": "edge", "voice": "tr-TR-EmelNeural", "base_rate": "-6%", "base_pitch": "-10Hz"},
+      "expressions": {
+        "nötr": "polite thin smile, hands folded in front",
+        "övünen": "smug proud smile, eyes closed, one hand raised as if presenting her son's achievements",
+        "dedikodu": "leaning in, hand cupped beside her mouth, whispering a secret with raised eyebrows",
+        "şüpheci": "looking over her glasses with one sharp eyebrow raised, lips pursed"
+      }
+    },
+    "furkan": {
+      "id": "furkan",
+      "name": "Furkan",
+      "display_name": "Furkan Amca",
+      "role": "Gösterişçi amca. Oğlunu, arabasını ve iş bağlantılarını anlatır.",
+      "age": 58,
+      "anchor_en": "Furkan, a 58-year-old Turkish uncle drawn in anime style, big broad build, slicked-back thick black hair with grey temples, full well-groomed salt-and-pepper beard, confident grin, wearing a brown leather jacket over a black turtleneck, a gold signet ring, car keys in hand",
+      "voice": {"engine": "edge", "voice": "tr-TR-AhmetNeural", "base_rate": "+6%", "base_pitch": "-20Hz"},
+      "expressions": {
+        "nötr": "confident relaxed grin, jingling car keys",
+        "övünen": "puffed-out chest, thumb pointing at himself, boastful laugh",
+        "kahkaha": "big hearty laugh, head thrown back, hand on his belly",
+        "şaşkın": "eyebrows shot up, mouth in a surprised O, keys frozen mid-air"
+      }
+    },
+    "enes": {
+      "id": "enes",
+      "name": "Enes",
+      "display_name": "Enes Amca",
+      "role": "Bilmiş amca. Her konuda tavsiyesi vardır; balık tutar, internetten haber okur.",
+      "age": 50,
+      "anchor_en": "Enes, a 50-year-old Turkish uncle drawn in anime style, thin wiry build, short curly salt-and-pepper hair under a grey flat cap, thin pencil mustache, round tortoiseshell glasses, lively narrow eyes, wearing an olive-green fishing vest over a red plaid flannel shirt",
+      "voice": {"engine": "edge", "voice": "tr-TR-AhmetNeural", "base_rate": "+10%", "base_pitch": "-4Hz"},
+      "expressions": {
+        "nötr": "friendly half-smile, hands in vest pockets",
+        "bilmiş": "know-it-all face, index finger raised as if lecturing, eyes closed confidently",
+        "şaşkın": "glasses slipping down his nose, mouth open in surprise",
+        "kahkaha": "wheezing laugh, slapping his knee"
+      }
     }
   },
   "emotion_map": {

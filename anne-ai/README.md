@@ -1,16 +1,30 @@
 # Anne AI — kurgumtv günlük komedi Shorts serisi
 
-Çok bilmiş, şefkatli ve müdahaleci bir Türk annesi, yapay zekâ asistanı gibi soruları cevaplıyor. Her bölümde tek bir kullanıcı sorusu ve annenin abartılı cevabı var. Bölümler birbirinden bağımsız. Hakaret, siyaset, nefret ve küfür yok, sıcak aile mizahı var.
+Çok bilmiş, şefkatli ve müdahaleci bir Türk annesi, yapay zekâ asistanı gibi soruları cevaplıyor. Her bölümde Ediz tek bir soru soruyor, Anne AI (Ebru) abartılı bir cevap veriyor. Görsel stil anime. Bölümler birbirinden bağımsız. Hakaret, siyaset, nefret ve küfür yok, sıcak aile mizahı var.
 
 - Format: 9:16, 1080x1920, 30 fps, 25–45 sn.
 - Dil: Türkçe.
+
+## Karakterler
+| Karakter | Rol | Ses (edge-tts) |
+|---|---|---|
+| **Ebru** | Anne — Anne AI | tr-TR-EmelNeural, temel ton |
+| **Emre** | Baba — sessiz, gazete okur, tek cümle patlatır | tr-TR-AhmetNeural, yavaş ve kalın |
+| **Ediz** | Büyük oğul — her bölümde soruyu soran kullanıcı | tr-TR-AhmetNeural, hafif tiz |
+| **Ege** | Küçük kardeş — gerektiğinde girer | tr-TR-AhmetNeural, hızlı ve genç |
+| **Emel Teyze** | Neşeli, gürültülü teyze | tr-TR-EmelNeural, hızlı ve tiz |
+| **Emine Teyze** | Sakin, iğneleyici teyze; "komşunun oğlu" kıyasları | tr-TR-EmelNeural, yavaş ve pes |
+| **Furkan Amca** | Gösterişçi amca | tr-TR-AhmetNeural, çok kalın |
+| **Enes Amca** | Bilmiş amca | tr-TR-AhmetNeural, hızlı |
+
+Teyze ve amca bölüme göre seçilir (`topics.csv` içindeki `cast` sütunu). Tanımlar, mimik listeleri ve ses ayarları `characters.json` dosyasında.
 - Araçlar: **tamamen ücretsiz ve açık kaynak.** Ücretli API ya da abonelik kullanılmıyor.
 
 > Bu klasör, `edegom1/yenidizimolu-turdun` deposunda Türkemon projesinin yanında, kendi başına çalışacak şekilde duruyor. Tüm komutları `anne-ai/` klasörünün içinden çalıştırın.
 
 ## Durum
 - [x] Proje yapısı, `characters.json`, `scripts/001.json`, `topics.csv`
-- [x] Görsel prompt'ları: [`docs/image_prompts.md`](docs/image_prompts.md)
+- [x] Anime görsel prompt'ları: [`docs/image_prompts.md`](docs/image_prompts.md) (`python tools/build_image_prompts.py` ile üretilir)
 - [ ] Görsellerin `assets/` altına eklenmesi (elle, ücretsiz bir görsel araçla)
 - [ ] Pipeline kodu (`main.py`, `src/`) ve GitHub Actions iş akışı
 
@@ -18,7 +32,9 @@
 ```
 anne-ai/
   main.py                 # tek komut: python main.py --episode 001
-  characters.json         # karakter sabitleri + duygu→ses eşlemesi
+  characters.json         # karakterler: rol, sabit anime tanımı, mimikler, ses + duygu→ses eşlemesi
+  locations.json          # İstanbul mekânları (anime arka plan tanımları)
+  tools/build_image_prompts.py  # image_prompts.md üreticisi
   topics.csv              # günlük konu havuzu
   scripts/001.json        # bölüm senaryosu (replik, duygu, plan, süre, altyazı)
   docs/image_prompts.md   # elle üretilecek görsellerin prompt'ları
@@ -58,7 +74,7 @@ python main.py --episode 001
 
 ## YouTube notları
 - Açıklamaya "kurgu/parodi" notu otomatik eklenir.
-- Yükleme sırasında YouTube Studio'da **"Değiştirilmiş veya sentetik içerik"** bildirimini işaretleyin. Görseller ve sesler yapay zekâ ile üretiliyor ve gerçekçi görünüyor.
+- Yükleme sırasında YouTube Studio'da **"Değiştirilmiş veya sentetik içerik"** bildirimini işaretleyin. Görseller anime tarzında olsa da sesler ve görseller yapay zekâ ile üretiliyor; şeffaflık için bildirimi işaretlemeniz önerilir.
 
 ## Lisans
 Kod: MIT ([LICENSE](LICENSE)). Görseller, üretildikleri aracın kullanım koşullarına tabidir.
