@@ -1,68 +1,312 @@
 {
-  "episode": "001",
-  "title": "Yılbaşında Dışarı Çıkmak",
-  "theme": "yılbaşı",
-  "duration_sec": 40.0,
-  "cast": ["ediz", "ebru", "emre"],
-  "mentioned": ["emel"],
-  "location": {
-    "id": "01_salon",
-    "description": "Kadıköy'de yılbaşı akşamı süslü apartman salonu; sehpada mandalina, kuruyemiş, ince belli bardakta çay; TV'de yılbaşı programı.",
-    "backgrounds": ["01_salon_wide.png", "01_salon_close.png"]
+ "episode": "001",
+ "title": "Yılbaşında Dışarı Çıkmak",
+ "theme": "yılbaşı",
+ "target_duration_sec": [
+  38,
+  45
+ ],
+ "cast": [
+  "ediz",
+  "ebru",
+  "emre",
+  "emel"
+ ],
+ "location": {
+  "id": "01_salon",
+  "description": "Kadıköy'de yılbaşı akşamı süslü apartman salonu; sehpada mandalina, kuruyemiş, ince belli bardakta çay; TV'de yılbaşı programı.",
+  "backgrounds": [
+   "01_salon_wide.png",
+   "01_salon_close.png"
+  ]
+ },
+ "music": {
+  "mood": "sıcak yılbaşı, çelesta + zil",
+  "source": "üretilmiş (numpy sentez), telifsiz",
+  "duck_db": -18,
+  "seed": 1
+ },
+ "ambience": "ev ortamı: oda tonu",
+ "hook": {
+  "_note": "İlk 3 saniye: ayrı bir intro kartı yerine, ilk planın üstünde büyük hook yazısı + pop efekti (izleyiciyi ilk saniyede yakalar).",
+  "t": [
+   0.0,
+   3.4
+  ],
+  "top": "ANNE AI'A YILBAŞI",
+  "top2": "PLANIMI SORDUM...",
+  "accent": "CEVABA BAK!"
+ },
+ "cta": {
+  "_note": "Son kart: Ebru'nun sesli CTA'sı ile birlikte ekranda yorum ve takip çağrısı.",
+  "line": "L12",
+  "big": "SENİN ANNEN NE DERDİ?",
+  "small": "YORUMA YAZ  •  TAKİP ET",
+  "sub": "Anne AI her gün yeni bir soruyu cevaplıyor"
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "bg": "01_salon_wide.png",
+   "kb": [
+    1.1,
+    1.02
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "layout": "single_wide",
+   "camera": "hook: hızlı zoom-out"
   },
-  "music": {"mood": "sıcak yılbaşı, hafif zil ve çelesta", "source": "üretilmiş (ffmpeg/numpy sentez), telifsiz", "duck_db": -18},
-  "ambience": "ev ortamı: uzaktan TV sesi, çay kaşığı şıngırtısı",
-  "intro": {"t": [0.0, 1.0], "card": "ANNE AI", "sub": "Bölüm 001"},
-  "shots": [
-    {"id": "S1", "t": [1.0, 6.2],  "bg": "01_salon_wide.png",  "camera": "geniş plan, yavaş zoom-in (Ken Burns 1.00→1.06)", "on_screen": ["ediz"]},
-    {"id": "S2", "t": [6.2, 13.4], "bg": "01_salon_close.png", "camera": "Ebru yakın plan, hafif sağa pan", "on_screen": ["ebru"]},
-    {"id": "S3", "t": [13.4, 20.6], "bg": "01_salon_close.png", "camera": "Ebru yakın, parmak sallama anında hızlı punch-in 1.00→1.12", "on_screen": ["ebru"]},
-    {"id": "S4", "t": [20.6, 26.6], "bg": "01_salon_wide.png",  "camera": "geniş plan, Ebru kadrajda, yavaş zoom-out", "on_screen": ["ebru"]},
-    {"id": "S5", "t": [26.6, 33.6], "bg": "01_salon_close.png", "camera": "Ebru çok yakın, elini kalbe koyar, yavaş dolly-in", "on_screen": ["ebru"]},
-    {"id": "S6", "t": [33.6, 36.4], "bg": "01_salon_wide.png",  "camera": "Baba Emre gazeteyi indirir, Ediz şaşkın; sabit", "on_screen": ["emre", "ediz"]},
-    {"id": "S7", "t": [36.4, 38.0], "bg": "01_salon_close.png", "camera": "Ediz çaresiz gülüş, sabit", "on_screen": ["ediz"]}
-  ],
-  "lines": [
-    {"id": "L01", "who": "ediz", "emotion": "nötr", "shot": "S1", "t": [1.3, 6.0], "expression": "umutlu",
-     "text": "Anne AI, yılbaşında arkadaşlarla dışarı çıkıp eğlenmek istiyorum, ne önerirsin?"},
-
-    {"id": "L02", "who": "ebru", "emotion": "endişeli", "shot": "S2", "t": [6.4, 9.0], "expression": "endişeli",
-     "text": "Ohh... Dışarı mı? Bu soğukta mı, Ediz'im?"},
-    {"id": "L03", "who": "ebru", "emotion": "alaycı", "shot": "S2", "t": [9.3, 13.2], "expression": "alaycı",
-     "text": "Hırkanı giydin mi? Giymedin. Biliyorum, giymedin."},
-
-    {"id": "L04", "who": "ebru", "emotion": "kızgın-ama-sevecen", "shot": "S3", "t": [13.5, 17.6], "expression": "kızgın",
-     "text": "Bak şimdi, dışarısı mikrop dolu. Mikrop kaparsın, ertesi gün çorba içersin, kim yapacak o çorbayı? Ben!"},
-    {"id": "L05", "who": "ebru", "emotion": "endişeli", "shot": "S3", "t": [17.9, 20.4], "expression": "endişeli",
-     "text": "Hem... yemek yedin mi sen oğlum? Yüzün sararmış."},
-
-    {"id": "L06", "who": "ebru", "emotion": "gururlu", "shot": "S4", "t": [20.8, 26.4], "expression": "gururlu",
-     "text": "Hem gerek yok dışarıya, canım. Ben sarma sardım, Emel Teyze'yi de çağırdım. Kapıda neredeyse."},
-
-    {"id": "L07", "who": "ebru", "emotion": "dramatik", "shot": "S5", "t": [26.7, 31.4], "expression": "dramatik",
-     "text": "Tamam... git. Git oğlum. Anneni yalnız bırak. Saat on ikide tek başıma mandalina soyarım."},
-    {"id": "L08", "who": "ebru", "emotion": "kızgın-ama-sevecen", "shot": "S5", "t": [31.5, 33.5], "expression": "kızgın",
-     "text": "...Ediz'im, hırkanı al da öyle git."},
-
-    {"id": "L09", "who": "emre", "emotion": "nötr", "shot": "S6", "t": [33.8, 36.2], "expression": "ciddi", "punchline": true,
-     "text": "Oğlum, bekle. Ben de geliyorum seninle."},
-
-    {"id": "L10", "who": "ediz", "emotion": "nötr", "shot": "S7", "t": [36.5, 37.8], "expression": "çaresiz", "sfx": "helpless_laugh",
-     "text": "Hah... tamam anne."}
-  ],
-  "reaction_frames": [
-    {"who": "ediz", "shot": "S6", "expression": "şaşkın"}
-  ],
-  "outro": {"t": [38.0, 40.0], "card": "Anne AI: Yanıt her zaman evdeki yemekle biter."},
-  "subtitles": {
-    "_note": "Altyazılar ayrı bir dosyada tutulmaz; 'lines' içindeki metinlerden ve konuşmacı adlarından (display_name) otomatik üretilir.",
-    "style": "büyük, kalın, kelime kelime vurgulu (karaoke), Türkçe karakter destekli (DejaVu Sans Bold / Noto Sans Bold)",
-    "max_words_per_line": 5,
-    "highlight_color": "#FFD34A"
+  {
+   "id": "S2",
+   "bg": "01_salon_close.png",
+   "kb": [
+    1.0,
+    1.06
+   ],
+   "pan": [
+    -0.02,
+    0.02
+   ],
+   "layout": "single_close",
+   "camera": "Ebru yakın, hafif sağa pan",
+   "header": "anne_ai"
   },
-  "youtube": {
-    "title": "Anne AI'a Yılbaşı Planını Sordum 😅 #shorts",
-    "description": "Yılbaşında dışarı çıkmak isteyen Ediz, Anne AI'a fikir soruyor... Ebru Anne'nin cevabı tahmin ettiğiniz gibi evdeki sarmayla bitiyor. Emel Teyze de yolda!\n\nBu video kurgudur ve parodidir; karakterler hayal ürünüdür. Görseller ve sesler yapay zekâ araçlarıyla üretilmiştir.\n\n#shorts #anneai #yılbaşı #türkanneleri #komedi",
-    "tags": ["anne ai", "türk annesi", "yılbaşı", "komedi", "shorts", "kurgumtv", "hırka giy", "yemek yedin mi", "anime"]
+  {
+   "id": "S3",
+   "bg": "01_salon_close.png",
+   "kb": [
+    1.04,
+    1.12
+   ],
+   "pan": [
+    0.02,
+    0.0
+   ],
+   "layout": "single_close",
+   "camera": "punch-in",
+   "header": "anne_ai"
+  },
+  {
+   "id": "S4",
+   "bg": "01_salon_wide.png",
+   "kb": [
+    1.08,
+    1.02
+   ],
+   "pan": [
+    0.0,
+    -0.02
+   ],
+   "layout": "single_wide",
+   "camera": "yavaş zoom-out",
+   "header": "anne_ai"
+  },
+  {
+   "id": "S5",
+   "bg": "01_salon_close.png",
+   "kb": [
+    1.02,
+    1.12
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "layout": "single_close",
+   "camera": "dramatik dolly-in",
+   "header": "anne_ai",
+   "tint": "dramatic"
+  },
+  {
+   "id": "S6",
+   "bg": "01_salon_wide.png",
+   "kb": [
+    1.0,
+    1.0
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "layout": "duo_wide",
+   "camera": "sabit, baba gazeteyi indirir",
+   "left": "emre",
+   "right": "ediz"
+  },
+  {
+   "id": "S7",
+   "bg": "01_salon_close.png",
+   "kb": [
+    1.06,
+    1.1
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "layout": "single_close",
+   "camera": "Ediz çaresiz, kapı zili"
+  },
+  {
+   "id": "S8",
+   "bg": "01_salon_close.png",
+   "kb": [
+    1.1,
+    1.14
+   ],
+   "pan": [
+    0.0,
+    0.0
+   ],
+   "layout": "cta",
+   "camera": "CTA kartı"
   }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "who": "ediz",
+   "emotion": "nötr",
+   "shot": "S1",
+   "expression": "umutlu",
+   "text": "Anne AI, yılbaşında dışarı çıkıp eğlenmek istiyorum. Ne önerirsin?"
+  },
+  {
+   "id": "L02",
+   "who": "ebru",
+   "emotion": "endişeli",
+   "shot": "S2",
+   "expression": "endişeli",
+   "sfx_before": "whoosh",
+   "text": "Ohh... Dışarı mı? Bu soğukta mı, Ediz'im?"
+  },
+  {
+   "id": "L03",
+   "who": "ebru",
+   "emotion": "alaycı",
+   "shot": "S2",
+   "expression": "alaycı",
+   "text": "Hırkanı giydin mi? Giymedin. Biliyorum, giymedin."
+  },
+  {
+   "id": "L04",
+   "who": "ebru",
+   "emotion": "kızgın-ama-sevecen",
+   "shot": "S3",
+   "expression": "kızgın",
+   "sfx_before": "whoosh",
+   "shake": true,
+   "text": "Dışarısı mikrop dolu! Hasta olursan o çorbayı kim yapacak? Ben!"
+  },
+  {
+   "id": "L05",
+   "who": "ebru",
+   "emotion": "endişeli",
+   "shot": "S3",
+   "expression": "endişeli",
+   "text": "Hem yemek yedin mi sen oğlum? Yüzün sararmış."
+  },
+  {
+   "id": "L06",
+   "who": "ebru",
+   "emotion": "gururlu",
+   "shot": "S4",
+   "expression": "gururlu",
+   "sfx_before": "whoosh",
+   "text": "Gerek yok dışarıya canım. Sarma sardım, Emel Teyze de geliyor!"
+  },
+  {
+   "id": "L07",
+   "who": "ebru",
+   "emotion": "dramatik",
+   "shot": "S5",
+   "expression": "dramatik",
+   "sfx_before": "whoosh",
+   "text": "Tamam, git oğlum. Anneni yalnız bırak. On ikide tek başıma mandalina soyarım."
+  },
+  {
+   "id": "L08",
+   "who": "ebru",
+   "emotion": "kızgın-ama-sevecen",
+   "shot": "S5",
+   "expression": "kızgın",
+   "text": "Ediz'im... hırkanı al da öyle git."
+  },
+  {
+   "id": "L09",
+   "who": "emre",
+   "emotion": "nötr",
+   "shot": "S6",
+   "expression": "ciddi",
+   "punchline": true,
+   "sfx_before": "sting",
+   "text": "Oğlum, bekle. Ben de geliyorum seninle."
+  },
+  {
+   "id": "L10",
+   "who": "ediz",
+   "emotion": "nötr",
+   "shot": "S7",
+   "expression": "çaresiz",
+   "text": "Hah... tamam anne."
+  },
+  {
+   "id": "L11",
+   "who": "emel",
+   "emotion": "nötr",
+   "shot": "S7",
+   "offscreen": true,
+   "fx": "door",
+   "sfx_before": "doorbell",
+   "text": "Ebruuu! Geldim, sarmalar nerede?"
+  },
+  {
+   "id": "L12",
+   "who": "ebru",
+   "emotion": "gururlu",
+   "shot": "S8",
+   "expression": "gururlu",
+   "sfx_before": "pop",
+   "text": "Sizin anneniz ne derdi? Yorumlara yazın. Hırkanızı da giyin!"
+  }
+ ],
+ "reaction_frames": [
+  {
+   "who": "ediz",
+   "shot": "S6",
+   "expression": "şaşkın"
+  },
+  {
+   "who": "ediz",
+   "shot": "S7",
+   "after": "L10",
+   "expression": "şaşkın"
+  }
+ ],
+ "subtitles": {
+  "_note": "Altyazılar ayrı dosyada tutulmaz; replik metinlerinden ve edge-tts kelime zamanlarından otomatik üretilir.",
+  "style": "büyük, kalın, kelime kelime vurgulu (karaoke)",
+  "max_words_per_line": 4,
+  "highlight_color": "#FFD34A"
+ },
+ "youtube": {
+  "title": "Anne AI'a Yılbaşı Planımı Sordum 😅 #shorts",
+  "description": "Yılbaşında dışarı çıkmak isteyen Ediz, Anne AI'a fikir soruyor... Ebru Anne'nin cevabı tahmin ettiğiniz gibi evdeki sarmayla bitiyor. Emel Teyze de kapıda!\n\nSenin annen ne derdi? Yorumlara yaz 👇 Her gün yeni bir soru için takip et.\n\nBu video kurgudur ve parodidir; karakterler hayal ürünüdür. Görseller ve sesler yapay zekâ araçlarıyla üretilmiştir.\n\n#shorts #anneai #yılbaşı #türkanneleri #komedi #anime",
+  "tags": [
+   "anne ai",
+   "türk annesi",
+   "yılbaşı",
+   "komedi",
+   "shorts",
+   "kurgumtv",
+   "hırka giy",
+   "yemek yedin mi",
+   "anime",
+   "türk aile mizahı"
+  ]
+ },
+ "tempo": "+10%"
 }

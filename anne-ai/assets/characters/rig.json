@@ -1,0 +1,6 @@
+{
+ "_note": "Ağız konumu karakter PNG'sinin kendi piksel koordinatlarında: [x, y, genişlik]. Görsel değişirse güncelleyin.",
+ "ediz_umutlu.png": {"mouth": [390, 361, 36]},
+ "ediz_şaşkın.png": {"mouth": [390, 361, 34]},
+ "emre_ciddi.png": {"mouth": [450, 516, 44], "mouth_color": [60, 20, 22]}
+}

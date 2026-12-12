@@ -2,8 +2,9 @@
 edge-tts>=7.0          # Microsoft nöral Türkçe sesler (tr-TR-EmelNeural, tr-TR-AhmetNeural), API anahtarı gerekmez
 pillow>=10.0           # kare çizimi, karakter katmanı, kartlar
 numpy>=1.26            # ses zarfı (ağız animasyonu), Ken Burns hesapları
-pydub>=0.25            # cümle birleştirme, boşluk ekleme
 python-dotenv>=1.0     # yerel .env okuma
+# Yerel karakter üretimi araçları için (isteğe bağlı, CI'da gerekmez):
+# torch diffusers==0.32.2 "transformers<4.50" accelerate peft "rembg[cpu]"
 # ffmpeg sistem paketi olarak gerekir (apt-get install ffmpeg)
 
 # İsteğe bağlı adaptörler (varsayılan DEĞİL, lisans uyarısı için README'ye bakın):

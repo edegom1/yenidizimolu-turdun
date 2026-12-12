@@ -25,8 +25,9 @@ Teyze ve amca bölüme göre seçilir (`topics.csv` içindeki `cast` sütunu). T
 ## Durum
 - [x] Proje yapısı, `characters.json`, `scripts/001.json`, `topics.csv`
 - [x] Anime görsel prompt'ları: [`docs/image_prompts.md`](docs/image_prompts.md) (`python tools/build_image_prompts.py` ile üretilir)
-- [ ] Görsellerin `assets/` altına eklenmesi (elle, ücretsiz bir görsel araçla)
-- [ ] Pipeline kodu (`main.py`, `src/`) ve GitHub Actions iş akışı
+- [x] Bölüm 001 görselleri: arka planlar (kullanıcı), karakterler (yerel açık kaynak anime modeli)
+- [x] Pipeline kodu (`main.py`, `src/`) ve GitHub Actions iş akışı
+- [x] Bölüm 001 videosu
 
 ## Klasör yapısı
 ```
@@ -35,11 +36,13 @@ anne-ai/
   characters.json         # karakterler: rol, sabit anime tanımı, mimikler, ses + duygu→ses eşlemesi
   locations.json          # İstanbul mekânları (anime arka plan tanımları)
   tools/build_image_prompts.py  # image_prompts.md üreticisi
+  tools/gen_characters_sd.py    # (isteğe bağlı) karakterleri yerelde, CPU'da üretme
+  tools/make_cutouts.py         # (isteğe bağlı) rembg isnet-anime ile arka plan temizleme
   topics.csv              # günlük konu havuzu
   scripts/001.json        # bölüm senaryosu (replik, duygu, plan, süre, altyazı)
   docs/image_prompts.md   # elle üretilecek görsellerin prompt'ları
   src/                    # pipeline modülleri
-  assets/characters/      # karakter görselleri (elle eklenir)
+  assets/characters/      # şeffaf karakter PNG'leri + rig.json (ağız konumları)
   assets/backgrounds/     # mekân görselleri (elle eklenir)
   assets/audio/           # üretilmiş müzik ve ortam sesleri
   output/                 # üretilen videolar (commit edilmez)
@@ -53,8 +56,28 @@ python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 sudo apt-get install -y ffmpeg fonts-dejavu-core
 cp .env.example .env   # isteğe bağlı; edge-tts için anahtar gerekmez
-python main.py --episode 001
+python main.py --episode 001 --check   # yalnızca görsel/senaryo kontrolü
+python main.py --episode 001           # video: output/anne_ai_001.mp4 + YouTube metni
+ANNE_PREVIEW_SEC=8 python main.py --episode 001   # hızlı önizleme (ilk 8 sn)
+python main.py --new                   # topics.csv'deki sıradaki konu için senaryo iskeleti
 ```
+
+Ara çıktılar `work/<bölüm>/` altında: replik sesleri (`tts/`), `timeline.json`, `voice.wav`, `bed.wav`, `sfx.wav`, `mix.wav`, `subs.ass`. Loglar `logs/` altında.
+
+## Bölüm yapısı (hook → hikâye → punchline → CTA)
+- **Hook (0–3 sn):** ayrı intro kartı yok; ilk karede beyaz flaş + büyük hook yazısı ("ANNE AI'A YILBAŞI PLANIMI SORDUM... CEVABA BAK!") ve pop efekti.
+- **Hikâye:** Ediz soruyu sorar, Ebru her cevabı hırka/yemek/komşuya bağlar. Plan geçişlerinde whoosh, kızgın replikte kamera sarsıntısı, dramatik replikte koyu vinyet.
+- **Punchline:** Baba Emre gazeteyi indirip tek cümle patlatır (sting efekti). Ardından kapı zili ve Emel Teyze.
+- **CTA:** Bulanık arka plan üzerinde "SENİN ANNEN NE DERDİ? / YORUMA YAZ • TAKİP ET" kartı, zıplayan ok ve Ebru'nun sesli çağrısı.
+
+## Karakter görselleri nasıl üretildi?
+Ücretli bir servis kullanılmadı. Karakterler yerelde, GPU'suz, açık kaynak **MeinaMix V11** (Stable Diffusion 1.5 tabanlı anime modeli, CreativeML OpenRAIL-M lisansı) ve **LCM-LoRA** ile üretildi:
+1. Her karakter için birkaç tohumla (seed) temel görsel üretilip en uygunu seçildi.
+2. Mimikler, aynı yüzün korunması için temel görselden img2img ile türetildi.
+3. Arka planlar `rembg` (isnet-anime) ile temizlenip şeffaf PNG yapıldı.
+4. Ağız animasyonu için ağız konumları `assets/characters/rig.json` dosyasına yazıldı.
+
+Kendi görsellerinizi kullanmak isterseniz aynı dosya adlarıyla `assets/characters/` altına koyun ve `rig.json` dosyasındaki ağız koordinatlarını güncelleyin (koordinat yoksa ağız animasyonu atlanır, konuşma "zıplaması" yine çalışır).
 
 ## Ses
 - **Varsayılan motor edge-tts.** Ücretsiz Microsoft nöral Türkçe seslerini kullanır: `tr-TR-EmelNeural`, `tr-TR-AhmetNeural`. Her replikteki duygu etiketi (`[endişeli]`, `[kızgın-ama-sevecen]`, `[dramatik]`, `[alaycı]`, `[gururlu]`) `characters.json` → `emotion_map` üzerinden hız, perde ve ses seviyesine çevrilir.
