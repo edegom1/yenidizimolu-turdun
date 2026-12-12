@@ -115,7 +115,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             add(cta_t0 + 1.0, total, "CtaSmall", r"{\pos(540,890)}" + cta["sub"], 3)
             for k in range(int((total - cta_t0 - 1.2) / 0.6)):  # zıplayan ok
                 a = cta_t0 + 1.2 + k * 0.6
-                add(a, a + 0.6, "Cta", r"{\pos(540,1010)\t(0,300,\fry0\fscy120)\t(300,600,\fscy100)}↓", 3)
+                add(a, a + 0.6, "Cta", r"{\pos(540,990)\t(0,300,\fry0\fscy120)\t(300,600,\fscy100)}↓", 3)
 
     # Karaoke altyazılar
     for L in timeline:
