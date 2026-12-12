@@ -1,0 +1,45 @@
+{
+  "_note": "anchor_en cümleleri TÜM görsel prompt'larda kelimesi kelimesine aynen kullanılır (görsel tutarlılık). Değiştirirseniz docs/image_prompts.md içindeki her prompt'u da güncelleyin.",
+  "style_anchor_en": "photorealistic portrait photograph, 85mm lens, soft natural window light, shallow depth of field, natural skin texture, plain light warm-grey seamless studio background, vertical 9:16 framing, waist-up, no text, no watermark",
+  "characters": {
+    "anne": {
+      "name": "Fatma Hanım",
+      "role": "Anne AI — çok bilmiş, şefkatli, müdahaleci Türk annesi asistan",
+      "age": "55-60",
+      "anchor_en": "a 58-year-old Turkish mother named Fatma, round soft face, short curly henna-tinted light-brown hair with a few silver strands, thick expressive eyebrows, warm large brown eyes, smile lines and a dimple on her left cheek, wearing a burgundy and dark-green patterned knitted cardigan over a cream floral blouse, a thin gold chain necklace",
+      "voice": {"engine": "edge", "voice": "tr-TR-EmelNeural", "base_rate": "+0%", "base_pitch": "+0Hz"},
+      "expressions": ["front_neutral", "side_profile", "eyebrow_raise", "hand_on_heart", "eye_roll", "finger_wag"],
+      "catchphrases": ["Yemek yedin mi?", "Hırka giy.", "Üşüyeceksin.", "Ben sana demiştim.", "Evlilik ne zaman?", "Komşunun oğlu...", "Çorap giy, ayakların üşür.", "Pazar günü temizlik var."]
+    },
+    "emre": {
+      "name": "Emre",
+      "role": "Soruyu soran oğul",
+      "age": "28",
+      "anchor_en": "a 28-year-old Turkish man named Emre, messy short black hair, two-day stubble, tired dark-brown eyes with slight under-eye shadows, lean face, wearing a charcoal-grey hooded sweatshirt",
+      "voice": {"engine": "edge", "voice": "tr-TR-AhmetNeural", "base_rate": "+4%", "base_pitch": "+6Hz"},
+      "expressions": ["front_neutral", "side_profile", "helpless_laugh", "facepalm"]
+    },
+    "baba": {
+      "name": "Baba (Hüseyin Bey)",
+      "role": "Sessiz; bölüm başına en fazla tek cümle patlatır",
+      "age": "62",
+      "anchor_en": "a 62-year-old Turkish father, bald crown with short grey hair on the sides, thick grey mustache, reading glasses pushed down his nose, calm deadpan expression, wearing a navy-blue knitted vest over a light-blue checked shirt",
+      "voice": {"engine": "edge", "voice": "tr-TR-AhmetNeural", "base_rate": "-10%", "base_pitch": "-14Hz"},
+      "expressions": ["front_deadpan"]
+    },
+    "ayten": {
+      "name": "Ayten Teyze",
+      "role": "Yalnızca telefon sesi (görsel gerekmez)",
+      "voice": {"engine": "edge", "voice": "tr-TR-EmelNeural", "base_rate": "+12%", "base_pitch": "+18Hz", "fx": "telephone"}
+    }
+  },
+  "emotion_map": {
+    "_note": "Duygu etiketi -> edge-tts rate/pitch/volume ve cümleler arası boşluk. Karakterin base değerlerine EKLENİR.",
+    "endişeli":            {"rate": "-6%",  "pitch": "+8Hz",  "volume": "+0%",  "gap_ms": [250, 400]},
+    "kızgın-ama-sevecen":  {"rate": "+14%", "pitch": "+4Hz",  "volume": "+12%", "gap_ms": [150, 220]},
+    "dramatik":            {"rate": "-16%", "pitch": "-6Hz",  "volume": "+4%",  "gap_ms": [320, 400]},
+    "alaycı":              {"rate": "+4%",  "pitch": "+12Hz", "volume": "+0%",  "gap_ms": [200, 300]},
+    "gururlu":             {"rate": "+0%",  "pitch": "+10Hz", "volume": "+6%",  "gap_ms": [200, 300]},
+    "nötr":                {"rate": "+0%",  "pitch": "+0Hz",  "volume": "+0%",  "gap_ms": [180, 300]}
+  }
+}

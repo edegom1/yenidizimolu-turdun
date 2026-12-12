@@ -1,0 +1,62 @@
+{
+  "episode": "001",
+  "title": "Yılbaşında Dışarı Çıkmak",
+  "theme": "yılbaşı",
+  "duration_sec": 39.0,
+  "location": {
+    "id": "01_salon",
+    "description": "Kadıköy'de yılbaşı akşamı süslü apartman salonu; sehpada mandalina, kuruyemiş, ince belli bardakta çay; TV'de yılbaşı programı.",
+    "backgrounds": ["01_salon_wide.png", "01_salon_close.png"]
+  },
+  "music": {"mood": "sıcak yılbaşı, hafif zil ve çelesta", "source": "üretilmiş (ffmpeg/numpy sentez), telifsiz", "duck_db": -18},
+  "ambience": "ev ortamı: uzaktan TV sesi, çay kaşığı şıngırtısı",
+  "intro": {"t": [0.0, 1.0], "card": "ANNE AI", "sub": "Bölüm 001"},
+  "shots": [
+    {"id": "S1", "t": [1.0, 6.2], "bg": "01_salon_wide.png", "camera": "geniş plan, yavaş zoom-in (Ken Burns 1.00→1.06)", "on_screen": ["emre"]},
+    {"id": "S2", "t": [6.2, 13.0], "bg": "01_salon_close.png", "camera": "anne yakın plan, hafif sağa pan", "on_screen": ["anne"]},
+    {"id": "S3", "t": [13.0, 20.0], "bg": "01_salon_close.png", "camera": "anne yakın, parmak sallama anında hızlı punch-in 1.00→1.12", "on_screen": ["anne"]},
+    {"id": "S4", "t": [20.0, 26.0], "bg": "01_salon_wide.png", "camera": "geniş plan, anne kadrajda, yavaş zoom-out", "on_screen": ["anne"]},
+    {"id": "S5", "t": [26.0, 32.6], "bg": "01_salon_close.png", "camera": "anne çok yakın, elini kalbe koyar, yavaş dolly-in", "on_screen": ["anne"]},
+    {"id": "S6", "t": [32.6, 35.4], "bg": "01_salon_wide.png", "camera": "baba kadraja girer, sabit", "on_screen": ["baba", "emre"]},
+    {"id": "S7", "t": [35.4, 37.0], "bg": "01_salon_close.png", "camera": "Emre çaresiz gülüş, sabit", "on_screen": ["emre"]}
+  ],
+  "lines": [
+    {"id": "L01", "who": "emre", "emotion": "nötr", "shot": "S1", "t": [1.3, 6.0],
+     "text": "Anne AI, yılbaşında arkadaşlarla dışarı çıkıp eğlenmek istiyorum, ne önerirsin?"},
+
+    {"id": "L02", "who": "anne", "emotion": "endişeli", "shot": "S2", "t": [6.4, 8.6], "expression": "eyebrow_raise",
+     "text": "Ohh... Dışarı mı? Bu soğukta mı?"},
+    {"id": "L03", "who": "anne", "emotion": "alaycı", "shot": "S2", "t": [8.9, 12.8], "expression": "eye_roll",
+     "text": "Hırkanı giydin mi? Giymedin. Biliyorum, giymedin."},
+
+    {"id": "L04", "who": "anne", "emotion": "kızgın-ama-sevecen", "shot": "S3", "t": [13.1, 17.0], "expression": "finger_wag",
+     "text": "Bak şimdi, dışarısı mikrop dolu. Mikrop kaparsın, ertesi gün çorba içersin, kim yapacak o çorbayı? Ben!"},
+    {"id": "L05", "who": "anne", "emotion": "endişeli", "shot": "S3", "t": [17.3, 19.8], "expression": "front_neutral",
+     "text": "Hem... yemek yedin mi sen? Yüzün sararmış."},
+
+    {"id": "L06", "who": "anne", "emotion": "gururlu", "shot": "S4", "t": [20.2, 25.8], "expression": "front_neutral",
+     "text": "Ama hadi canım, gerek yok dışarıya. Ben zaten sarma açtım, Ayten Teyze'yi de çağırdım. Kapıda neredeyse."},
+
+    {"id": "L07", "who": "anne", "emotion": "dramatik", "shot": "S5", "t": [26.1, 30.8], "expression": "hand_on_heart",
+     "text": "Tamam... git. Git oğlum. Anneni yalnız bırak. Saat on ikide tek başıma mandalina soyarım."},
+    {"id": "L08", "who": "anne", "emotion": "kızgın-ama-sevecen", "shot": "S5", "t": [30.9, 32.5], "expression": "finger_wag",
+     "text": "...Hırkanı al da öyle git."},
+
+    {"id": "L09", "who": "baba", "emotion": "nötr", "shot": "S6", "t": [32.8, 35.2], "punchline": true,
+     "text": "Oğlum, bekle. Ben de geliyorum seninle."},
+
+    {"id": "L10", "who": "emre", "emotion": "nötr", "shot": "S7", "t": [35.5, 36.8], "sfx": "helpless_laugh",
+     "text": "Hah... tamam anne."}
+  ],
+  "outro": {"t": [37.0, 39.0], "card": "Anne AI: Yanıt her zaman evdeki yemekle biter."},
+  "subtitles": {
+    "style": "büyük, kalın, kelime kelime vurgulu (karaoke), Türkçe karakter destekli (DejaVu Sans Bold / Noto Sans Bold)",
+    "max_words_per_line": 5,
+    "highlight_color": "#FFD34A"
+  },
+  "youtube": {
+    "title": "Anne AI'a Yılbaşı Planını Sordum 😅 #shorts",
+    "description": "Yılbaşında dışarı çıkmak isteyen Emre, Anne AI'a fikir soruyor... Cevap tahmin ettiğiniz gibi evdeki sarmayla bitiyor.\n\nBu video kurgudur ve parodidir; karakterler hayal ürünüdür. Görseller ve sesler yapay zekâ araçlarıyla üretilmiştir.\n\n#shorts #anneai #yılbaşı #türkanneleri #komedi",
+    "tags": ["anne ai", "türk annesi", "yılbaşı", "komedi", "shorts", "kurgumtv", "hırka giy", "yemek yedin mi"]
+  }
+}

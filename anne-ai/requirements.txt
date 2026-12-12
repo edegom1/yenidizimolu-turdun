@@ -1,0 +1,11 @@
+# Anne AI — tamamen ücretsiz / açık kaynak bağımlılıklar
+edge-tts>=7.0          # Microsoft nöral Türkçe sesler (tr-TR-EmelNeural, tr-TR-AhmetNeural), API anahtarı gerekmez
+pillow>=10.0           # kare çizimi, karakter katmanı, kartlar
+numpy>=1.26            # ses zarfı (ağız animasyonu), Ken Burns hesapları
+pydub>=0.25            # cümle birleştirme, boşluk ekleme
+python-dotenv>=1.0     # yerel .env okuma
+# ffmpeg sistem paketi olarak gerekir (apt-get install ffmpeg)
+
+# İsteğe bağlı adaptörler (varsayılan DEĞİL, lisans uyarısı için README'ye bakın):
+# piper-tts            # tr_TR-dfki-medium — ticari olmayan lisans
+# TTS                  # Coqui XTTS-v2 — Coqui Public Model License (ticari olmayan)

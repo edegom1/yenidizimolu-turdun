@@ -1,0 +1,11 @@
+id,theme,question,phrase_pool,location
+001,yılbaşı,"Anne AI, yılbaşında arkadaşlarla dışarı çıkıp eğlenmek istiyorum, ne önerirsin?",yemek|hırka|komşu,01_salon
+002,yemek,"Anne AI, bu akşam dışarıdan yemek söylesem olur mu?",yemek|ben sana demiştim,02_mutfak
+003,hırka,"Anne AI, İstiklal'de yılbaşı ışıklarına bakmaya gideceğim, ne giyeyim?",hırka|çorap|üşüyeceksin,03_istiklal
+004,evlilik,"Anne AI, sevgilimle Galata manzaralı bir balkonda yılbaşı yapacağız.",evlilik|komşunun oğlu,04_galata_balkon
+005,alışveriş,"Anne AI, Kapalıçarşı'dan yılbaşı hediyesi almak istiyorum, önerin var mı?",komşu|ben sana demiştim,05_kapalicarsi
+006,market,"Anne AI, manavdan ne alayım?",yemek|ütü,06_manav
+007,ulaşım,"Anne AI, gece vapurla Beşiktaş'a geçeceğim, sorun olur mu?",üşüyeceksin|hırka,07_besiktas_iskele
+008,kar,"Anne AI, kar yağmış, dışarıda kartopu oynayacağım!",çorap|hırka|üşüyeceksin,08_karli_sokak
+009,temizlik,"Anne AI, pazar günü geç kalksam olur mu?",pazar temizliği|ütü,02_mutfak
+010,komşu,"Anne AI, yeni bir işe başladım!",komşunun oğlu|gururlu,01_salon

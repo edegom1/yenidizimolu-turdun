@@ -1,0 +1,22 @@
+# Gizli bilgiler asla commit edilmez
+.env
+*.env.local
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Üretim çıktıları ve ara dosyalar
+output/*
+!output/.gitkeep
+work/
+logs/
+*.log
+
+# Büyük/üretilmiş ses ve video
+assets/audio/generated/
+*.mp4
+*.wav
+!assets/audio/*.wav
