@@ -5,6 +5,7 @@ Eksik görsel varsa net bir liste ile durur. Karakter görselleri şeffaf PNG de
 """
 from __future__ import annotations
 
+import os
 from pathlib import Path
 
 from PIL import Image
@@ -38,6 +39,9 @@ def check(script: dict) -> None:
     chars, bgs = required(script)
     missing = [f"assets/backgrounds/{b}" for b in bgs if not find(BG_DIR, b)]
     missing += [f"assets/characters/{c}" for c in chars if not find(CHAR_DIR, c)]
+    if missing and os.environ.get("ANNE_PREVIEW_SEC"):
+        log.warning("ÖNİZLEME: eksik görseller atlanıyor: %s", ", ".join(missing))
+        return
     if missing:
         raise PipelineError(
             "Eksik görseller var, video üretilmedi:\n  - " + "\n  - ".join(missing)

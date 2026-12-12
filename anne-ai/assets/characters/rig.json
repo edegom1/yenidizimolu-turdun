@@ -1,6 +1,50 @@
 {
  "_note": "Ağız konumu karakter PNG'sinin kendi piksel koordinatlarında: [x, y, genişlik]. Görsel değişirse güncelleyin.",
- "ediz_umutlu.png": {"mouth": [390, 361, 36]},
- "ediz_şaşkın.png": {"mouth": [390, 361, 34]},
- "emre_ciddi.png": {"mouth": [450, 516, 44], "mouth_color": [60, 20, 22]}
+ "ediz_umutlu.png": {
+  "mouth": [
+   390,
+   361,
+   36
+  ]
+ },
+ "ediz_şaşkın.png": {
+  "mouth": [
+   390,
+   361,
+   34
+  ]
+ },
+ "emre_ciddi.png": {
+  "mouth": [
+   450,
+   516,
+   44
+  ],
+  "mouth_color": [
+   60,
+   20,
+   22
+  ]
+ },
+ "ebru_endişeli.png": {
+  "mouth": [
+   410,
+   437,
+   34
+  ]
+ },
+ "ebru_alaycı.png": {
+  "mouth": [
+   402,
+   437,
+   34
+  ]
+ },
+ "ebru_kızgın.png": {
+  "mouth": [
+   400,
+   441,
+   36
+  ]
+ }
 }
